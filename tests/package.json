@@ -1,0 +1,24 @@
+{
+  "name": "tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "selenium:promo": "ts-node selenium/specs/cart/promo-third-drink.spec.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "@types/selenium-webdriver": "^4.35.1",
+    "chromedriver": "^141.0.3",
+    "cypress": "^13.6.0",
+    "geckodriver": "^6.0.2",
+    "selenium-webdriver": "^4.37.0",
+    "typescript": "^5.9.3"
+  }
+}
