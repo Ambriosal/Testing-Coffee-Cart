@@ -15,10 +15,11 @@
   "devDependencies": {
     "@types/node": "^24.9.1",
     "@types/selenium-webdriver": "^4.35.1",
-    "chromedriver": "^141.0.3",
-    "cypress": "^13.6.0",
+    "chromedriver": "^141.0.6",
+    "cypress": "^13.13.0",
+    "cypress-real-events": "^1.15.0",
     "geckodriver": "^6.0.2",
-    "selenium-webdriver": "^4.37.0",
+    "selenium-webdriver": "^4.38.0",
     "typescript": "^5.9.3"
   }
 }
