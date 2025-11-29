@@ -7,18 +7,24 @@
     "cypress:open": "cypress open",
     "cypress:run": "cypress run",
     "selenium:promo": "ts-node selenium/specs/cart/promo-third-drink.spec.ts",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test:selenium": "mocha -r ts-node/register e2e/selenium/specs/**/*.spec.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@types/chai": "^5.2.3",
+    "@types/cypress": "^1.1.6",
+    "@types/mocha": "^10.0.10",
     "@types/node": "^24.9.1",
     "@types/selenium-webdriver": "^4.35.1",
+    "chai": "^6.2.0",
     "chromedriver": "^141.0.3",
     "cypress": "^13.6.0",
     "geckodriver": "^6.0.2",
+    "mocha": "^11.7.4",
     "selenium-webdriver": "^4.37.0",
+    "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   }
 }

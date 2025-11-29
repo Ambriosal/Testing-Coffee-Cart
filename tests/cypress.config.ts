@@ -2,7 +2,7 @@ import { defineConfig } from 'cypress'
 
 export default defineConfig({
   e2e: {
-    baseUrl: 'https://coffee-cart.app/', // UPDATE to your app's URL
+    baseUrl: 'http://localhost:5173', // UPDATE to your app's URL
     specPattern: 'e2e/cypress/e2e/**/*.cy.{js,ts}',
     supportFile: 'e2e/cypress/support/e2e.ts',
     fixturesFolder: 'e2e/cypress/fixtures',
